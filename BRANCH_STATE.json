@@ -1,10 +1,17 @@
 {
   "schema": "governed-branch-state-v1",
-  "branch": "main",
-  "role": "MAIN",
+  "branch": "identity_register",
+  "role": "IDENTITY_REGISTER",
   "active_scope": "NSE_FEFFERMAN_B_0001",
-  "local_target": null,
+  "local_target": "Register canonical Lean endpoint and identity declarations for possible use as explicit hypothesized or axiomatic inputs, without evidence promotion.",
   "evidence_status": "NONE",
   "obstructions": [],
-  "provider_pin_file": "WORKFLOW_PROVIDER.json"
+  "provider_pin_file": "WORKFLOW_PROVIDER.json",
+  "downstream_extensions": [
+    {
+      "field": "role",
+      "value": "IDENTITY_REGISTER",
+      "basis": "The pinned provider defines identity_register as a branch family, while its BRANCH_STATE role enum does not yet enumerate that family."
+    }
+  ]
 }

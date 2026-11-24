@@ -1,0 +1,19 @@
+{
+  "schema": "branch-authentication-v1",
+  "authorization_signal": "BRANCH-AUTHENTICATED",
+  "authorization_status": "CONSUMED",
+  "repository": "randogelist/Navier-Stokes-Fefferman-B",
+  "branch": "identity_register",
+  "base_branch": "main",
+  "base_commit": "3152a28a9fd65937b8ddc79aeceef9fd42237e81",
+  "role": "IDENTITY_REGISTER",
+  "project_id": "NSE_FEFFERMAN_B_0001",
+  "active_scope": "Proving NSE-B",
+  "endpoints": [],
+  "target": "Register exact Lean endpoint and identity declarations that may be consumed as explicit hypothesized or axiomatic inputs, without asserting their realization.",
+  "merge_destination": "main",
+  "single_use": true,
+  "consumed_action": "CREATE_BRANCH_AND_INITIALIZE_BRANCH_STATE",
+  "goal_change": false,
+  "evidence_promotion": false
+}

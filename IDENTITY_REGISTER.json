@@ -1,0 +1,22 @@
+{
+  "schema": "nse-b-identity-register-v1",
+  "project_id": "NSE_FEFFERMAN_B_0001",
+  "branch": "identity_register",
+  "status": "OPEN",
+  "evidence_status": "NONE",
+  "canonical_lean_root": "NavierStokesFeffermanB/IdentityRegister",
+  "admissible_input_modes": [
+    "EXPLICIT_HYPOTHESIS",
+    "STRUCTURED_INPUT",
+    "AXIOM_DECLARATION"
+  ],
+  "identities": [],
+  "endpoints": [],
+  "rules": [
+    "A registered declaration is an interface, not a proof.",
+    "Every unresolved premise must remain explicit in a theorem type, structured input, or declared axiom surface.",
+    "Prepared source is not verified proof.",
+    "No entry may be marked unconditional without matching Netcup final-pass, exact-type, transitive-axiom, hash, and publication evidence.",
+    "Spines and bridges must import canonical registered constants rather than copy or shadow them."
+  ]
+}
