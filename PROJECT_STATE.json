@@ -1,14 +1,16 @@
 {
   "schema": "governed-project-state-v1",
   "project_id": "NSE_FEFFERMAN_B_0001",
-  "project_goal": "Prove that for every viscosity nu > 0 and every smooth mean-zero divergence-free datum a on T^3, the unforced three-dimensional incompressible Navier-Stokes equations admit a unique global smooth solution.",
+  "project_goal": "Proving NSE-B",
   "structural_phase": "SPINE_CONSTRUCTION",
   "active_spine": null,
   "status": "OPEN",
   "provider_pin": "WORKFLOW_PROVIDER.json",
   "notes": [
+    "Formal scope: prove periodic Fefferman-B global smooth regularity for every viscosity nu > 0 and every smooth mean-zero divergence-free datum on T^3.",
+    "The project goal was explicitly set by the user to: Proving NSE-B.",
     "Initialization is architecture-only; no mathematical proof payload or compiler evidence has been imported.",
-    "Initial working mode is B-tier preparation.",
-    "The project goal is periodic Fefferman-B regularity and is not asserted as proved."
+    "Current working mode is B-tier preparation.",
+    "The project goal is not asserted as proved."
   ]
 }

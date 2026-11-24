@@ -5,7 +5,8 @@ NAVIER-STOKES-FEFFERMAN-B INDEX
   repository: randogelist/Navier-Stokes-Fefferman-B
   branch: main
   project id: NSE_FEFFERMAN_B_0001
-  goal: periodic Fefferman-B global smooth regularity
+  goal: Proving NSE-B
+  formal goal: periodic Fefferman-B global smooth regularity
   structural phase: SPINE_CONSTRUCTION
   active Spine: NONE
   selected mode: B_TIER_PREPARATION

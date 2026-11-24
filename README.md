@@ -9,6 +9,7 @@ This repository is a governed downstream proof program for the periodic three-di
 | Repository | `randogelist/Navier-Stokes-Fefferman-B` |
 | Governed branch | `main` |
 | Project ID | `NSE_FEFFERMAN_B_0001` |
+| Project goal | `Proving NSE-B` |
 | Workflow provider | `randogelist/workflows-paradise` |
 | Provider version | `1.0.0` |
 | Exact provider commit | `911540d4d2909ed1a99291b609a07e242167a61a` |
@@ -27,7 +28,9 @@ This repository is a governed downstream proof program for the periodic three-di
 
 ## Project goal
 
-Prove the periodic Fefferman-B regularity statement for the unforced three-dimensional incompressible Navier–Stokes equations: for every viscosity `ν > 0` and every smooth mean-zero divergence-free datum
+**Proving NSE-B.**
+
+Its formal scope is the periodic Fefferman-B regularity statement for the unforced three-dimensional incompressible Navier–Stokes equations: for every viscosity `ν > 0` and every smooth mean-zero divergence-free datum
 
 ```text
 a ∈ C∞_{σ,0}(T³; R³),
@@ -43,7 +46,7 @@ u(0) = a
 
 admits a unique global smooth solution.
 
-This is the repository's mathematical goal, not a claim that the goal has been achieved.
+This is the repository's mathematical goal and formal scope, not a claim that the goal has been achieved.
 
 ## Evidence boundary
 
@@ -102,4 +105,4 @@ No active Spine or bridge has yet been registered. The first mathematical constr
 
 ## Current conclusion
 
-The repository is governed and ready for B-tier route construction. It contains no verified proof of Navier–Stokes regularity.
+The repository is governed with MACRO goal `Proving NSE-B` and is ready for B-tier route construction. It contains no verified proof of Navier–Stokes regularity.
