@@ -3,14 +3,14 @@
   "project_id": "NSE_FEFFERMAN_B_0001",
   "project_goal": "Proving NSE-B",
   "structural_phase": "SPINE_CONSTRUCTION",
-  "active_spine": null,
+  "active_spine": "Spine_0001",
   "status": "OPEN",
   "provider_pin": "WORKFLOW_PROVIDER.json",
   "notes": [
     "Formal scope: prove periodic Fefferman-B global smooth regularity for every viscosity nu > 0 and every smooth mean-zero divergence-free datum on T^3.",
     "The project goal was explicitly set by the user to: Proving NSE-B.",
-    "Initialization is architecture-only; no mathematical proof payload or compiler evidence has been imported.",
-    "Current working mode is B-tier preparation.",
+    "Spine_0001 is branch-local and authorized for B-tier design on observer/Spine_0001/junction/dagger-textbook-dirichlet.",
+    "No mathematical proof payload, Lean compiler evidence, theorem audit, or evidence promotion is asserted by branch authentication.",
     "The project goal is not asserted as proved."
   ]
 }

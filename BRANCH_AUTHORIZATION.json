@@ -1,19 +1,32 @@
 {
   "schema": "branch-authentication-v1",
   "authorization_signal": "BRANCH-AUTHENTICATED",
+  "authorization_alias": "BA",
   "authorization_status": "CONSUMED",
   "repository": "randogelist/Navier-Stokes-Fefferman-B",
-  "branch": "identity_register",
-  "base_branch": "main",
-  "base_commit": "3152a28a9fd65937b8ddc79aeceef9fd42237e81",
-  "role": "IDENTITY_REGISTER",
+  "branch": "observer/Spine_0001/junction/dagger-textbook-dirichlet",
+  "base_branch": "identity_register",
+  "base_commit": "4fd56bd7425a8fc3e1327ca1c18b12aaa3ba7f6f",
+  "role": "OBSERVER",
   "project_id": "NSE_FEFFERMAN_B_0001",
   "active_scope": "Proving NSE-B",
-  "endpoints": [],
-  "target": "Register exact Lean endpoint and identity declarations that may be consumed as explicit hypothesized or axiomatic inputs, without asserting their realization.",
+  "endpoints": [
+    "EP0001_TEXTBOOK_DIRICHLET_GRH",
+    "EP0002_NSE_B"
+  ],
+  "target": "Freeze the Spine_0001 B-tier node ABI, exact adjacent bridge signatures, PDE/arithmetic import firewall, conditional root signature, and first derivation obstruction for the Dagger/Textbook-Dirichlet core-closure route.",
+  "source_record": {
+    "title": "DAGGER_TEXTBOOK_DIRICHLET_CORE_CLOSURE",
+    "artifact": "DAGGER_TEXTBOOK_DIRICHLET_CORE_CLOSURE_LEAN_SPINE_B_TIER_v0_2 (2).txt",
+    "version": "0.2",
+    "date": "2026-11-25",
+    "source_project": "Weak_Fefferman_B",
+    "tier": "B_TIER"
+  },
   "merge_destination": "main",
   "single_use": true,
-  "consumed_action": "CREATE_BRANCH_AND_INITIALIZE_BRANCH_STATE",
+  "consumed_action": "CREATE_BRANCH_AND_INITIALIZE_SPINE_DESIGN_STATE",
   "goal_change": false,
-  "evidence_promotion": false
+  "evidence_promotion": false,
+  "lean_execution": false
 }

@@ -1,10 +1,40 @@
 {
   "schema": "governed-spine-v1",
   "project_id": "NSE_FEFFERMAN_B_0001",
-  "active_spine": null,
+  "active_spine": "Spine_0001",
+  "route_name": "dagger-textbook-dirichlet-core-closure",
+  "design_tier": "B_TIER",
+  "design_status": "BRANCH_AUTHORIZED",
   "ordered_nodes": [],
   "required_bridges": [],
   "chain_status": "OPEN_CHAIN",
   "integrated_status": "NOT_STARTED",
-  "sealed": false
+  "sealed": false,
+  "source_record": {
+    "title": "DAGGER_TEXTBOOK_DIRICHLET_CORE_CLOSURE",
+    "version": "0.2",
+    "date": "2026-11-25",
+    "project": "Weak_Fefferman_B",
+    "status": "B_TIER_LEAN_SPINE_DESIGN"
+  },
+  "authorized_layers": [
+    "TOP_PDE_REDUCTION",
+    "JUNCTION_PROVENANCE",
+    "BOTTOM_DIRICHLET_CORE_GAP",
+    "CONDITIONAL_ROOT"
+  ],
+  "import_firewall": {
+    "pde_modules": "Spine02 through Spine08",
+    "arithmetic_entry": "Spine09 provenance junction followed by Spine10 and later",
+    "rule": "No file after Spine09 may be imported into Spine02 through Spine08."
+  },
+  "pending_freeze": [
+    "canonical node ABI",
+    "exact adjacent bridge signatures",
+    "conditional root signature",
+    "first blocked edge",
+    "exact QFB tail interface type"
+  ],
+  "lean_execution": "NONE",
+  "evidence_promotion": "NONE"
 }

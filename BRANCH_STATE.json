@@ -1,17 +1,17 @@
 {
   "schema": "governed-branch-state-v1",
-  "branch": "identity_register",
-  "role": "IDENTITY_REGISTER",
+  "branch": "observer/Spine_0001/junction/dagger-textbook-dirichlet",
+  "role": "OBSERVER",
   "active_scope": "NSE_FEFFERMAN_B_0001",
-  "local_target": "Register canonical Lean endpoint and identity declarations for possible use as explicit hypothesized or axiomatic inputs, without evidence promotion.",
+  "local_target": "Freeze the Spine_0001 B-tier node ABI, adjacent bridge signatures, PDE/arithmetic import firewall, conditional root signature, and first derivation obstruction for the Dagger/Textbook-Dirichlet route.",
   "evidence_status": "NONE",
   "obstructions": [],
   "provider_pin_file": "WORKFLOW_PROVIDER.json",
-  "downstream_extensions": [
-    {
-      "field": "role",
-      "value": "IDENTITY_REGISTER",
-      "basis": "The pinned provider defines identity_register as a branch family, while its BRANCH_STATE role enum does not yet enumerate that family."
-    }
-  ]
+  "authorized_endpoints": [
+    "EP0001_TEXTBOOK_DIRICHLET_GRH",
+    "EP0002_NSE_B"
+  ],
+  "source_record": "DAGGER_TEXTBOOK_DIRICHLET_CORE_CLOSURE_LEAN_SPINE_B_TIER_v0_2 (2).txt",
+  "goal_change": false,
+  "evidence_promotion": false
 }
