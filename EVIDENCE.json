@@ -1,0 +1,17 @@
+{
+  "schema": "governed-evidence-state-v1",
+  "project_id": "NSE_FEFFERMAN_B_0001",
+  "evidence_status": "NONE",
+  "source_candidates": 0,
+  "netcup_work_passes": 0,
+  "trigger_ready_candidates": 0,
+  "netcup_final_passes": 0,
+  "ci_published_binaries": 0,
+  "frozen_unconditional_bridges": 0,
+  "spine_fragments_verified": 0,
+  "spines_sealed": 0,
+  "receipts": [],
+  "binary_packages": [],
+  "audits": [],
+  "unknown_evidence": []
+}

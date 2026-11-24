@@ -1,0 +1,69 @@
+NAVIER-STOKES-FEFFERMAN-B INDEX
+================================
+
+[PROJECT]
+  repository: randogelist/Navier-Stokes-Fefferman-B
+  branch: main
+  project id: NSE_FEFFERMAN_B_0001
+  goal: periodic Fefferman-B global smooth regularity
+  structural phase: SPINE_CONSTRUCTION
+  active Spine: NONE
+  selected mode: B_TIER_PREPARATION
+  status: OPEN
+
+[WORKFLOW-PROVIDER]
+  repository: randogelist/workflows-paradise
+  branch label: main
+  exact commit: 911540d4d2909ed1a99291b609a07e242167a61a
+  version: 1.0.0
+  pin file: WORKFLOW_PROVIDER.json
+  sync status: PINNED
+
+[EXECUTION-POLICY]
+  local Lean: FORBIDDEN
+  local Lake: FORBIDDEN
+  assistant-side Lean: FORBIDDEN
+  local kernel audits: FORBIDDEN
+  authorized Lean host: NETCUP_ONLY
+  GitHub Actions Lean compilation: FORBIDDEN
+  GitHub role: static validation; receipt verification; hash verification; unchanged binary publication
+
+[EVIDENCE]
+  evidence status: NONE
+  source candidates: 0
+  Netcup work passes: 0
+  trigger-ready candidates: 0
+  Netcup final passes: 0
+  CI-published binaries: 0
+  frozen unconditional bridges: 0
+  verified Spine fragments: 0
+  sealed Spines: 0
+
+[GRAPH]
+  registered nodes: 0
+  registered bridges: 0
+  registered endpoints: 0
+  registered identities: 0
+  registered adapters: 0
+  active chain: OPEN_CHAIN
+  project goal reached: FALSE
+
+[PRIMARY-CONTROL-FILES]
+  WORKFLOW_PROVIDER.json
+  README.md
+  GPT.txt
+  INDEX-WORTHY.txt
+  PROJECT_STATE.json
+  BRANCH_STATE.json
+  NODES.json
+  BRIDGES.json
+  SPINE.json
+  REGISTRIES.json
+  EVIDENCE.json
+  INIT_REPORT.md
+  AGENTS.md
+
+[NEXT-AUTHORIZED-STEP]
+  Define one B-tier candidate Spine with ordered nodes, exact endpoint meanings,
+  explicit premises, individually reasoned edges, and the first blocked edge.
+  Do not claim verification or root closure.

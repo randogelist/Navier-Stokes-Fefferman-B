@@ -1,0 +1,10 @@
+{
+  "schema": "governed-spine-v1",
+  "project_id": "NSE_FEFFERMAN_B_0001",
+  "active_spine": null,
+  "ordered_nodes": [],
+  "required_bridges": [],
+  "chain_status": "OPEN_CHAIN",
+  "integrated_status": "NOT_STARTED",
+  "sealed": false
+}

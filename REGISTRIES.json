@@ -1,0 +1,30 @@
+{
+  "schema": "governed-registries-v1",
+  "project_id": "NSE_FEFFERMAN_B_0001",
+  "projects": [
+    {
+      "id": "NSE_FEFFERMAN_B_0001",
+      "status": "OPEN",
+      "state_file": "PROJECT_STATE.json"
+    }
+  ],
+  "spines": [],
+  "nodes": [],
+  "endpoint_interfaces": [],
+  "bridges": [],
+  "identities": [],
+  "adapters": [],
+  "binary_artifacts": [],
+  "trigger_events": [],
+  "seals": [],
+  "admission_checkers": [],
+  "witness_candidates": [],
+  "workflow_provider_pins": [
+    {
+      "path": "WORKFLOW_PROVIDER.json",
+      "repository": "randogelist/workflows-paradise",
+      "commit": "911540d4d2909ed1a99291b609a07e242167a61a",
+      "status": "PINNED"
+    }
+  ]
+}
