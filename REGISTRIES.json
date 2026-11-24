@@ -10,9 +10,28 @@
   ],
   "spines": [],
   "nodes": [],
-  "endpoint_interfaces": [],
+  "endpoint_interfaces": [
+    {
+      "id": "EP0001",
+      "name": "TEXTBOOK_DIRICHLET_GRH",
+      "branch": "identity_register",
+      "module": "NavierStokesFeffermanB.IdentityRegister.TextbookGRH",
+      "canonical_proposition": "NavierStokesFeffermanB.IdentityRegister.TextbookGeneralizedRiemannHypothesis",
+      "manifest": "endpoints/EP0001_TEXTBOOK_DIRICHLET_GRH.json",
+      "status": "SOURCE_CANDIDATE",
+      "evidence_status": "NONE"
+    }
+  ],
   "bridges": [],
-  "identities": [],
+  "identities": [
+    {
+      "id": "ID0001",
+      "name": "DIRICHLET_L_ZEROS_ON_LINE_ALIAS",
+      "branch": "identity_register",
+      "module": "NavierStokesFeffermanB.IdentityRegister.TextbookGRH",
+      "status": "SOURCE_CANDIDATE"
+    }
+  ],
   "adapters": [],
   "binary_artifacts": [],
   "trigger_events": [],

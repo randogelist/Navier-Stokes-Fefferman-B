@@ -1,0 +1,60 @@
+{
+  "schema": "nse-b-endpoint-interface-v1",
+  "endpoint_id": "EP0001",
+  "project_id": "NSE_FEFFERMAN_B_0001",
+  "branch": "identity_register",
+  "name": "TEXTBOOK_DIRICHLET_GRH",
+  "module": "NavierStokesFeffermanB.IdentityRegister.TextbookGRH",
+  "source_path": "NavierStokesFeffermanB/IdentityRegister/TextbookGRH.lean",
+  "source_blob_sha": "bac11a3736b4f679d7aad8fc12d9719011c1797b",
+  "canonical_import": "NavierStokesFeffermanB.IdentityRegister",
+  "canonical_proposition": "NavierStokesFeffermanB.IdentityRegister.TextbookGeneralizedRiemannHypothesis",
+  "compatibility_alias": "NavierStokesFeffermanB.IdentityRegister.DirichletLZerosOnLine",
+  "per_character_proposition": "NavierStokesFeffermanB.IdentityRegister.TextbookDirichletGRHFor",
+  "structured_input": "NavierStokesFeffermanB.IdentityRegister.TextbookGRHInput",
+  "instantiation_theorems": [
+    "NavierStokesFeffermanB.IdentityRegister.TextbookGeneralizedRiemannHypothesis.instantiate",
+    "NavierStokesFeffermanB.IdentityRegister.TextbookGRHInput.instantiate",
+    "NavierStokesFeffermanB.IdentityRegister.TextbookGRHInput.zero_re"
+  ],
+  "mathematical_scope": {
+    "family": "actual Dirichlet L-functions",
+    "moduli": "all N : Nat with NeZero N",
+    "characters": "all DirichletCharacter Complex N, including imprimitive characters",
+    "zero_region": "0 < re(s) and re(s) < 1",
+    "conclusion": "re(s) = 1/2"
+  },
+  "input_contract": {
+    "preferred_mode": "EXPLICIT_HYPOTHESIS_OR_STRUCTURED_INPUT",
+    "global_axiom_declared": false,
+    "proof_payload_present": false,
+    "consumer_obligation": "Supply TextbookGeneralizedRiemannHypothesis or TextbookGRHInput explicitly."
+  },
+  "status": "SOURCE_CANDIDATE",
+  "evidence_status": "NONE",
+  "compilation": {
+    "authorized_host": "NETCUP_ONLY",
+    "status": "NOT_RUN",
+    "exact_type_audit": "NOT_RUN",
+    "transitive_axiom_audit": "NOT_RUN",
+    "published_binary": false
+  },
+  "mathlib_api_reference": {
+    "repository": "leanprover-community/mathlib4",
+    "commit_observed": "aad247f928b1eb7c58478742119fdd15a37f0ffd",
+    "module": "Mathlib.NumberTheory.LSeries.DirichletContinuation",
+    "function": "DirichletCharacter.LFunction",
+    "dependency_pin_status": "NOT_YET_ESTABLISHED_FOR_THIS_REPOSITORY"
+  },
+  "external_statement_compatibility": {
+    "name": "DirichletLZerosOnLine",
+    "shape": "forall N [NeZero N] chi s, 0 < re(s) -> re(s) < 1 -> L(s,chi)=0 -> re(s)=1/2",
+    "claim": "DEFINITIONAL_INTERFACE_COMPATIBILITY_CANDIDATE",
+    "verification": "NOT_RUN"
+  },
+  "notes": [
+    "This endpoint is an interface for hypothesis injection, not a proof of GRH.",
+    "No closure signal is authorized.",
+    "Prepared source does not imply successful Lean elaboration."
+  ]
+}

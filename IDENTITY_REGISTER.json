@@ -10,8 +10,37 @@
     "STRUCTURED_INPUT",
     "AXIOM_DECLARATION"
   ],
-  "identities": [],
-  "endpoints": [],
+  "identities": [
+    {
+      "id": "ID0001",
+      "name": "DIRICHLET_L_ZEROS_ON_LINE_ALIAS",
+      "kind": "DEFINITIONAL_ALIAS",
+      "module": "NavierStokesFeffermanB.IdentityRegister.TextbookGRH",
+      "fully_qualified_name": "NavierStokesFeffermanB.IdentityRegister.DirichletLZerosOnLine",
+      "target": "NavierStokesFeffermanB.IdentityRegister.TextbookGeneralizedRiemannHypothesis",
+      "status": "SOURCE_CANDIDATE",
+      "verification": "NOT_RUN"
+    }
+  ],
+  "endpoints": [
+    {
+      "id": "EP0001",
+      "name": "TEXTBOOK_DIRICHLET_GRH",
+      "kind": "HYPOTHESIS_INTERFACE",
+      "module": "NavierStokesFeffermanB.IdentityRegister.TextbookGRH",
+      "source_path": "NavierStokesFeffermanB/IdentityRegister/TextbookGRH.lean",
+      "manifest_path": "endpoints/EP0001_TEXTBOOK_DIRICHLET_GRH.json",
+      "canonical_proposition": "NavierStokesFeffermanB.IdentityRegister.TextbookGeneralizedRiemannHypothesis",
+      "per_character_proposition": "NavierStokesFeffermanB.IdentityRegister.TextbookDirichletGRHFor",
+      "structured_input": "NavierStokesFeffermanB.IdentityRegister.TextbookGRHInput",
+      "input_mode": "EXPLICIT_HYPOTHESIS_OR_STRUCTURED_INPUT",
+      "scope": "All positive moduli and all complex Dirichlet characters.",
+      "status": "SOURCE_CANDIDATE",
+      "evidence_status": "NONE",
+      "global_axiom_declared": false,
+      "proof_claim": false
+    }
+  ],
   "rules": [
     "A registered declaration is an interface, not a proof.",
     "Every unresolved premise must remain explicit in a theorem type, structured input, or declared axiom surface.",
