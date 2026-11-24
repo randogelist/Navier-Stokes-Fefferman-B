@@ -20,6 +20,16 @@
       "target": "NavierStokesFeffermanB.IdentityRegister.TextbookGeneralizedRiemannHypothesis",
       "status": "SOURCE_CANDIDATE",
       "verification": "NOT_RUN"
+    },
+    {
+      "id": "ID0002",
+      "name": "NSE_B_ALIAS",
+      "kind": "DEFINITIONAL_ALIAS",
+      "module": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+      "fully_qualified_name": "NavierStokesFeffermanB.IdentityRegister.NSE_B",
+      "target": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+      "status": "SOURCE_CANDIDATE",
+      "verification": "NOT_RUN"
     }
   ],
   "endpoints": [
@@ -35,6 +45,24 @@
       "structured_input": "NavierStokesFeffermanB.IdentityRegister.TextbookGRHInput",
       "input_mode": "EXPLICIT_HYPOTHESIS_OR_STRUCTURED_INPUT",
       "scope": "All positive moduli and all complex Dirichlet characters.",
+      "status": "SOURCE_CANDIDATE",
+      "evidence_status": "NONE",
+      "global_axiom_declared": false,
+      "proof_claim": false
+    },
+    {
+      "id": "EP0002",
+      "name": "NSE_B",
+      "kind": "HYPOTHESIS_INTERFACE",
+      "module": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+      "source_path": "NavierStokesFeffermanB/IdentityRegister/NSEB.lean",
+      "manifest_path": "endpoints/EP0002_NSE_B.json",
+      "semantic_model": "NavierStokesFeffermanB.IdentityRegister.PeriodicNSEBModel",
+      "canonical_proposition": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+      "structured_input": "NavierStokesFeffermanB.IdentityRegister.NSEBInput",
+      "input_mode": "EXPLICIT_HYPOTHESIS_OR_STRUCTURED_INPUT",
+      "scope": "Periodic three-dimensional incompressible unforced Navier-Stokes global smooth regularity.",
+      "semantic_binding": "EXPLICIT_MODEL_PARAMETER",
       "status": "SOURCE_CANDIDATE",
       "evidence_status": "NONE",
       "global_axiom_declared": false,

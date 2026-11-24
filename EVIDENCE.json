@@ -2,7 +2,7 @@
   "schema": "governed-evidence-state-v1",
   "project_id": "NSE_FEFFERMAN_B_0001",
   "evidence_status": "NONE",
-  "source_candidates": 1,
+  "source_candidates": 2,
   "netcup_work_passes": 0,
   "trigger_ready_candidates": 0,
   "netcup_final_passes": 0,

@@ -20,6 +20,17 @@
       "manifest": "endpoints/EP0001_TEXTBOOK_DIRICHLET_GRH.json",
       "status": "SOURCE_CANDIDATE",
       "evidence_status": "NONE"
+    },
+    {
+      "id": "EP0002",
+      "name": "NSE_B",
+      "branch": "identity_register",
+      "module": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+      "semantic_model": "NavierStokesFeffermanB.IdentityRegister.PeriodicNSEBModel",
+      "canonical_proposition": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+      "manifest": "endpoints/EP0002_NSE_B.json",
+      "status": "SOURCE_CANDIDATE",
+      "evidence_status": "NONE"
     }
   ],
   "bridges": [],
@@ -29,6 +40,13 @@
       "name": "DIRICHLET_L_ZEROS_ON_LINE_ALIAS",
       "branch": "identity_register",
       "module": "NavierStokesFeffermanB.IdentityRegister.TextbookGRH",
+      "status": "SOURCE_CANDIDATE"
+    },
+    {
+      "id": "ID0002",
+      "name": "NSE_B_ALIAS",
+      "branch": "identity_register",
+      "module": "NavierStokesFeffermanB.IdentityRegister.NSEB",
       "status": "SOURCE_CANDIDATE"
     }
   ],

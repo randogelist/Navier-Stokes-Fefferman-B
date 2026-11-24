@@ -1,0 +1,55 @@
+{
+  "schema": "nse-b-endpoint-interface-v1",
+  "endpoint_id": "EP0002",
+  "project_id": "NSE_FEFFERMAN_B_0001",
+  "branch": "identity_register",
+  "name": "NSE_B",
+  "module": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+  "source_path": "NavierStokesFeffermanB/IdentityRegister/NSEB.lean",
+  "source_blob_sha": "1c0254877d8e7ea2fc89a6ef860dbd592144b70a",
+  "canonical_import": "NavierStokesFeffermanB.IdentityRegister",
+  "semantic_model": "NavierStokesFeffermanB.IdentityRegister.PeriodicNSEBModel",
+  "canonical_proposition": "NavierStokesFeffermanB.IdentityRegister.NSEB",
+  "compatibility_aliases": [
+    "NavierStokesFeffermanB.IdentityRegister.NSE_B",
+    "NavierStokesFeffermanB.IdentityRegister.PeriodicFeffermanB"
+  ],
+  "structured_input": "NavierStokesFeffermanB.IdentityRegister.NSEBInput",
+  "instantiation_theorems": [
+    "NavierStokesFeffermanB.IdentityRegister.NSEB.instantiate",
+    "NavierStokesFeffermanB.IdentityRegister.NSEBInput.instantiate"
+  ],
+  "mathematical_scope": {
+    "domain": "periodic three-dimensional incompressible unforced Navier-Stokes",
+    "viscosity": "all nu : Real with 0 < nu",
+    "data": "all smooth mean-zero divergence-free data on T^3",
+    "conclusion": "existence and uniqueness of a global smooth solution"
+  },
+  "semantic_binding": {
+    "mode": "EXPLICIT_MODEL_PARAMETER",
+    "canonical_concrete_torus_model": "NOT_YET_REGISTERED",
+    "reason": "No concrete canonical torus/NSE ABI has yet been selected in this repository; the endpoint must not invent or shadow one.",
+    "required_future_adapter": "Bind PeriodicNSEBModel to the selected canonical PDE formalization."
+  },
+  "input_contract": {
+    "preferred_mode": "EXPLICIT_HYPOTHESIS_OR_STRUCTURED_INPUT",
+    "global_axiom_declared": false,
+    "proof_payload_present": false,
+    "consumer_obligation": "Supply an explicit PeriodicNSEBModel and either NSEB model or NSEBInput model."
+  },
+  "status": "SOURCE_CANDIDATE",
+  "evidence_status": "NONE",
+  "compilation": {
+    "authorized_host": "NETCUP_ONLY",
+    "status": "NOT_RUN",
+    "exact_type_audit": "NOT_RUN",
+    "transitive_axiom_audit": "NOT_RUN",
+    "published_binary": false
+  },
+  "notes": [
+    "This endpoint is an interface for hypothesis injection, not a proof of NSE-B.",
+    "The model parameter keeps every analytic semantic premise explicit.",
+    "No closure signal is authorized.",
+    "Prepared source does not imply successful Lean elaboration."
+  ]
+}
