@@ -1,5 +1,7 @@
 # Navier–Stokes Fefferman B
 
+Use [CI_ROUTING.json](CI_ROUTING.json) for new provider work on WSL-Leaner. The native cache on E: holds generated binaries. GitHub artifact uploads and Netcup dispatch are disabled.
+
 This repository is a governed downstream proof program for the periodic three-dimensional Navier–Stokes regularity problem. It is initialized under the exact-commit workflow authority of `randogelist/workflows-paradise`.
 
 ## Formal current state
@@ -23,7 +25,8 @@ This repository is a governed downstream proof program for the periodic three-di
 | Frozen unconditional bridges | `0` |
 | Sealed Spines | `0` |
 | Local Lean/Lake execution | `FORBIDDEN` |
-| Authorized Lean execution | `EXTERNAL_NETCUP_ONLY` |
+| Current provider runner | WSL-Leaner on E: |
+| Lean execution | Separate authorization required |
 | GitHub Actions Lean compilation | `FORBIDDEN` |
 
 ## Project goal
@@ -52,7 +55,7 @@ This is the repository's mathematical goal and formal scope, not a claim that th
 
 Initialization establishes architecture only. No mathematical proof payload, Lean source candidate, external compiler receipt, theorem-type audit, axiom audit, binary package, frozen bridge, or integrated seal has been imported or certified.
 
-The evidence ladder is:
+The pinned historical provider classified evidence using this ladder:
 
 ```text
 SOURCE_CANDIDATE
@@ -83,9 +86,9 @@ A moving provider branch is not evidence. Provider synchronization does not chan
 
 ## Execution policy
 
-Lean and Lake must not be executed locally, assistant-side, or in GitHub Actions. The only authorized Lean host is the persistent Netcup environment with a pinned toolchain and dependency cache. If that external environment is unavailable, retain the candidate and report the obstruction; do not fall back to local execution.
+New provider work targets the private WSL2 distribution Leaner on E:. If the runner is unavailable, the work stays pending. Netcup dispatch and fallback are retired. This routing change does not authorize Lean, Lake or kernel execution.
 
-GitHub Actions may perform static validation, authenticate Netcup receipts, verify source and binary hashes, and publish unchanged binary packages. It must not compile Lean.
+Perform static checks on E: and verify historical receipts offline.
 
 ## Branch discipline
 
@@ -106,3 +109,5 @@ No active Spine or bridge has yet been registered. The first mathematical constr
 ## Current conclusion
 
 The repository is governed with MACRO goal `Proving NSE-B` and is ready for B-tier route construction. It contains no verified proof of Navier–Stokes regularity.
+
+From a checkout on E:, run `python3 -I -B ci/validate_static.py` to validate the governed state and exact provider pin.

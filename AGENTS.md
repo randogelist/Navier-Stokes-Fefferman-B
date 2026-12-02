@@ -1,5 +1,7 @@
 # Repository operating rules
 
+Use [CI_ROUTING.json](CI_ROUTING.json) for new provider work on WSL-Leaner. The native cache on E: holds generated binaries. GitHub artifact uploads and Netcup dispatch are disabled.
+
 ## Initialization
 
 Before acting on this repository:
@@ -13,7 +15,7 @@ Before acting on this repository:
 
 ## Execution boundary
 
-Do not run Lean or Lake locally, assistant-side, or in GitHub Actions. Do not perform local kernel audits. Lean execution is authorized only on the persistent Netcup server using the pinned toolchain and dependency cache. If Netcup is unavailable, preserve the candidate and report the obstruction; do not use a local fallback.
+New provider work targets the private WSL2 distribution Leaner on E:. If the runner is unavailable, the work stays pending. Netcup dispatch and fallback are retired. This routing change does not authorize Lean, Lake or kernel execution.
 
 Prepared source is not a verified proof. A mutable Netcup work pass is not a Netcup final pass. A Netcup final pass is not a published binary. A published binary is not a frozen bridge without the exact bridge contract. Frozen bridges do not by themselves constitute a sealed Spine.
 
@@ -31,4 +33,4 @@ Keep `main` limited to architecture, registries, frozen interfaces, integrated s
 
 At the first unresolved derivation edge, record `BLOCKED_EDGE`, `CAUSE`, and `UNRESOLVED_REQUIREMENT`, then stop the remaining derivation. Do not infer the root conclusion from an incomplete chain. Do not emit closure signals without matching authenticated evidence.
 
-GitHub Actions may statically validate files, verify authenticated receipts and hashes, and publish unchanged Netcup binary packages. It must not compile Lean.
+Perform static checks on E: and verify historical receipts offline.
